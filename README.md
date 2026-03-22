@@ -225,8 +225,8 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-jeet079-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeet079)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeet%20Patel-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jeetpatel)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn]()
+[![Gmail]()
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-6C63FF?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/jeet079)
 
 </div>
